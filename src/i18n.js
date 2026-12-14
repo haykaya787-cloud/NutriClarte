@@ -59,6 +59,15 @@ en: {
 </div>
 <h2>Our mission</h2>
 <p><strong>La santé sans confusion. Wellness made simple.</strong> We want every shopper, whatever their health condition or language, to make a confident choice in the aisle.</p>
+<h2>Our values</h2>
+<p class="values-tag">Clarity in service of health.</p>
+<div class="grid2 values">
+  <div class="card value"><h3>It matters.</h3><p class="muted">Every score has the potential to influence what someone chooses to eat today. We publish nothing we wouldn't trust for our own families.</p></div>
+  <div class="card value"><h3>Own your space.</h3><p class="muted">Every team member takes responsibility for their area of expertise and cares for it with diligence.</p></div>
+  <div class="card value"><h3>Celebrate each other.</h3><p class="muted">We recognize and celebrate every step forward, both our own and our partners'.</p></div>
+  <div class="card value"><h3>Team first.</h3><p class="muted">When a team is cared for, it can better care for you, our partners, and our community.</p></div>
+  <div class="card value"><h3>Connect the dots.</h3><p class="muted">We pay attention to the details, and when we get something wrong, we make it right.</p></div>
+</div>
 <p><a class="btn" href="#contact">Contact the team</a></p>`,
   "page.support":`
 <span class="eyebrow">Support</span>
@@ -171,6 +180,15 @@ fr: {
 </div>
 <h2>Notre mission</h2>
 <p><strong>La santé sans confusion. Wellness made simple.</strong> Nous voulons que chaque personne, quels que soient son état de santé ou sa langue, puisse faire un choix éclairé en épicerie.</p>
+<h2>Nos valeurs</h2>
+<p class="values-tag">La clarté au service de la santé.</p>
+<div class="grid2 values">
+  <div class="card value"><h3>Ça compte.</h3><p class="muted">Chaque score peut influencer ce que vous choisissez de manger aujourd'hui. Nous ne publions rien en quoi nous n'aurions pas confiance pour nos propres familles.</p></div>
+  <div class="card value"><h3>Assumer son rôle.</h3><p class="muted">Chaque membre de l'équipe est responsable de son domaine d'expertise et en prend soin avec rigueur.</p></div>
+  <div class="card value"><h3>On s'encourage.</h3><p class="muted">Nous reconnaissons et célébrons chaque avancée, la nôtre comme celle de nos partenaires.</p></div>
+  <div class="card value"><h3>L'équipe d'abord.</h3><p class="muted">Une équipe dont on prend soin peut mieux prendre soin de vous, de nos partenaires et de notre communauté.</p></div>
+  <div class="card value"><h3>Relier les points.</h3><p class="muted">Nous portons attention aux détails et, quand nous nous trompons, nous le reconnaissons et corrigeons le tir.</p></div>
+</div>
 <p><a class="btn" href="#contact">Contacter l'équipe</a></p>`,
   "page.support":`
 <span class="eyebrow">Soutien</span>
@@ -283,6 +301,15 @@ es: {
 </div>
 <h2>Nuestra misión</h2>
 <p><strong>La santé sans confusion. Wellness made simple.</strong> Queremos que cada persona, sin importar su condición de salud o su idioma, pueda elegir con confianza en el supermercado.</p>
+<h2>Nuestros valores</h2>
+<p class="values-tag">Claridad al servicio de la salud.</p>
+<div class="grid2 values">
+  <div class="card value"><h3>Importa.</h3><p class="muted">Cada puntuación puede influir en las decisiones que tomas sobre tu alimentación. Solo publicamos información en la que confiaríamos para nuestras propias familias.</p></div>
+  <div class="card value"><h3>Asume la responsabilidad.</h3><p class="muted">Cada persona es dueña de su área y la cuida con compromiso.</p></div>
+  <div class="card value"><h3>Nos impulsamos unos a otros.</h3><p class="muted">Celebramos cada logro, tanto el nuestro como el de nuestros aliados.</p></div>
+  <div class="card value"><h3>El equipo es lo primero.</h3><p class="muted">Un equipo bien cuidado puede cuidar mejor de ti, de nuestros aliados y de nuestra comunidad.</p></div>
+  <div class="card value"><h3>Conectamos los puntos.</h3><p class="muted">Escuchamos los detalles y, cuando nos equivocamos, lo reconocemos y lo corregimos.</p></div>
+</div>
 <p><a class="btn" href="#contact">Contactar al equipo</a></p>`,
   "page.support":`
 <span class="eyebrow">Soporte</span>
